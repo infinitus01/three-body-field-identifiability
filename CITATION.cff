@@ -5,6 +5,7 @@ title: 三體 只移動星體，能否分辨共同場與同步分層場？ 完�
 authors:
 - name: MINGHUNG
 version: 1.0.0
+doi: 10.5281/zenodo.25422595
 date-released: '2026-12-20'
 repository-code: https://github.com/infinitus01/three-body-field-identifiability
 url: https://github.com/infinitus01/three-body-field-identifiability/releases/tag/v1.0.0

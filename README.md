@@ -10,7 +10,7 @@
 
 ## 三體 R5 · [v1.0.0](https://github.com/infinitus01/three-body-field-identifiability/releases/tag/v1.0.0)
 
-**MINGHUNG** · 2026-12-20（臺北） · [下載完整重播包](https://github.com/infinitus01/three-body-field-identifiability/archive/refs/tags/v1.0.0.zip) · [影片](ThreeBody_R5.mp4) · [詳細操作](README.txt) · [引用格式](CITATION.cff)
+**MINGHUNG** · 2026-12-20（臺北） · [下載完整重播包](https://github.com/infinitus01/three-body-field-identifiability/archive/refs/tags/v1.0.0.zip) · [影片](ThreeBody_R5.mp4) · [詳細操作](README.txt) · [引用格式](CITATION.cff) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25422595)
 
 解壓縮後，先在資料夾中執行 `python -B check_files.py` 核對檔案。可直接用瀏覽器開啟 `ThreeBody_R5.html` 查看軌跡和等待實驗。若要重算全部數值，請用乾淨的 Python 3.12 環境，在同一目錄執行以下指令，並選用尚不存在的輸出目錄。
 
@@ -183,6 +183,6 @@ $$
 
 ## 引用與授權
 
-MINGHUNG（2026）。《三體 只移動星體，能否分辨共同場與同步分層場？ 完整推導與反例》[研究軟體與資料，v1.0.0]。[GitHub 發行版本](https://github.com/infinitus01/three-body-field-identifiability/releases/tag/v1.0.0)。
+MINGHUNG（2026）。《三體 只移動星體，能否分辨共同場與同步分層場？ 完整推導與反例》[研究軟體與資料，v1.0.0]。Zenodo。[https://doi.org/10.5281/zenodo.25422595](https://doi.org/10.5281/zenodo.25422595) · [GitHub 發行版本](https://github.com/infinitus01/three-body-field-identifiability/releases/tag/v1.0.0)。
 
 [程式採 MIT](LICENSE)，[文章、圖表、影片與資料採 CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。詳見[授權範圍](LICENSING.md)。
