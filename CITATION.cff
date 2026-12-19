@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: 引用本版請使用下列作者、完整標題與版本。Please cite the version of the software you used.
+type: software
+title: 三體 只移動星體，能否分辨共同場與同步分層場？ 完整推導與反例
+authors:
+- name: MINGHUNG
+version: 1.0.0
+date-released: '2026-12-20'
+repository-code: https://github.com/infinitus01/three-body-field-identifiability
+url: https://github.com/infinitus01/three-body-field-identifiability/releases/tag/v1.0.0
+abstract: 在可重置的平面三體模型中，觀測者只能移動星體，並在釋放後讀取排序邊長。若各層接收相同輸入且初始同步，單場與分層場在這些操作下觀測等價。改成局部接收後，四拍形變能產生可觀測差異。重播包提供推導、拍長誤判的反例、等待法、留出測試、含噪結果及獨立積分驗算。研究範圍限於指定的無因次模型。
+keywords:
+- three-body problem
+- observational equivalence
+- structural identifiability
+- experimental design
+- coupled oscillators
+license:
+- MIT
+- CC-BY-4.0

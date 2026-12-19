@@ -1,0 +1,21 @@
+{
+  "title": "三體 只移動星體，能否分辨共同場與同步分層場？ 完整推導與反例",
+  "creators": [
+    {
+      "name": "MINGHUNG"
+    }
+  ],
+  "version": "1.0.0",
+  "description": "<p>在可重置的平面三體模型中，觀測者只能移動星體，並在釋放後讀取排序邊長。若各層接收相同輸入且初始同步，單場與分層場在這些操作下觀測等價。改成局部接收後，四拍形變能產生可觀測差異。重播包提供推導、拍長誤判的反例、等待法、留出測試、含噪結果及獨立積分驗算。研究範圍限於指定的無因次模型。</p><p>Can stellar motion distinguish a shared field from synchronized layers? This release gives a proof of observational equivalence for common input, a local-input counterexample, and reproducible numerical tests of a waiting-time estimator. It does not infer the number of physical layers in the universe.</p><p>Code is licensed under the MIT License. The original text, figures, video and research data are licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. See LICENSING.md for scope.</p>",
+  "keywords": [
+    "three-body problem",
+    "observational equivalence",
+    "structural identifiability",
+    "experimental design",
+    "coupled oscillators"
+  ],
+  "license": "mit",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "zho"
+}

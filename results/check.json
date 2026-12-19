@@ -1,0 +1,82 @@
+{
+  "atol": 2e-15,
+  "cases": 628,
+  "d_max_abs": 2.8983482280864337e-12,
+  "frames": 41448,
+  "integrator": "DOP853",
+  "kinds": {
+    "local": {
+      "cases": 196,
+      "d_max_abs": 2.8983482280864337e-12,
+      "d_peak_case": 582,
+      "d_peak_index": [
+        65,
+        2
+      ],
+      "frames": 12936,
+      "p_max_abs": 8.659739592076221e-15,
+      "p_peak_case": 624,
+      "p_peak_index": [
+        0
+      ],
+      "passed": true,
+      "q_max_abs": 1.2655935485667126e-15,
+      "q_peak_case": 432,
+      "q_peak_index": [
+        0
+      ]
+    },
+    "single": {
+      "cases": 216,
+      "d_max_abs": 2.318367720022252e-12,
+      "d_peak_case": 19,
+      "d_peak_index": [
+        65,
+        2
+      ],
+      "frames": 14256,
+      "p_max_abs": 7.4495964952348e-14,
+      "p_peak_case": 20,
+      "p_peak_index": [
+        0
+      ],
+      "passed": true,
+      "q_max_abs": 1.1435297153639112e-14,
+      "q_peak_case": 22,
+      "q_peak_index": [
+        0
+      ]
+    },
+    "strict": {
+      "cases": 216,
+      "d_max_abs": 2.318811809232102e-12,
+      "d_peak_case": 43,
+      "d_peak_index": [
+        65,
+        2
+      ],
+      "frames": 14256,
+      "p_max_abs": 7.427392034742297e-14,
+      "p_peak_case": 44,
+      "p_peak_index": [
+        0
+      ],
+      "passed": true,
+      "q_max_abs": 1.1268763699945339e-14,
+      "q_peak_case": 46,
+      "q_peak_index": [
+        1
+      ]
+    }
+  },
+  "numpy": "2.3.5",
+  "p_max_abs": 7.4495964952348e-14,
+  "passed": true,
+  "q_max_abs": 1.1435297153639112e-14,
+  "reference_sha256": "501da4653b75a1e6f453b447c8ec663678f0074df282867b347ab703ed558569",
+  "rtol": 1.5e-13,
+  "scipy": "1.17.0",
+  "scope": "Release q,p and sorted pair distances at every recorded time. No mechanism inferred.",
+  "test": "max_abs < tol",
+  "tol": 1e-08
+}

@@ -8,6 +8,20 @@
 
 本文討論可重置的無因次平面模型。下文補出短稿的中間推導。所有結果都以指定的觀測與運動方程為限，不涉及真實宇宙的維度，亦不求一般牛頓三體問題的解析解。
 
+## 三體 R5 · [v1.0.0](https://github.com/infinitus01/three-body-field-identifiability/releases/tag/v1.0.0)
+
+**MINGHUNG** · 2026-12-20（臺北） · [下載完整重播包](https://github.com/infinitus01/three-body-field-identifiability/archive/refs/tags/v1.0.0.zip) · [影片](ThreeBody_R5.mp4) · [詳細操作](README.txt) · [引用格式](CITATION.cff)
+
+解壓縮後，先在資料夾中執行 `python -B check_files.py` 核對檔案。可直接用瀏覽器開啟 `ThreeBody_R5.html` 查看軌跡和等待實驗。若要重算全部數值，請用乾淨的 Python 3.12 環境，在同一目錄執行以下指令，並選用尚不存在的輸出目錄。
+
+```bash
+python -m pip install -r requirements.txt
+python -B rerun.py replay
+python -B compare_results.py replay
+```
+
+發版前，15 份 JSON 逐位元組吻合。不同平台的數值函式庫可能產生浮點差異。[重播說明](README.txt) 列有環境版本與獨立積分驗證方式。下方推導可搭配僅用 Python 標準函式庫的 `verify.py` 閱讀。
+
 ## 一、哪些不同的世界永遠分不開？
 
 令 $W_1$ 為單場宇宙，$W_N$ 為有 $N>1$ 層的宇宙。觀測者可用的全部操作記作 $\mathcal U$，包括依先前讀數選擇下一步。$O(W,u)$ 是在世界 $W$ 執行 $u$ 時取得的整段取樣時間與排序邊長紀錄。
@@ -166,3 +180,9 @@ $$
 **可辨認某個響應，不足以唯一認定其物理載體或層數。** 尤其在共同輸入的原規則下，增加實驗次數也不能打破已證明的觀測等價。若換成不同阻尼、非線性接收或多個混合頻率，應另行檢查估計式成立的條件。
 
 [研究短稿與三篇相關文獻](ThreeBody_R5_zh-TW.md)
+
+## 引用與授權
+
+MINGHUNG（2026）。《三體 只移動星體，能否分辨共同場與同步分層場？ 完整推導與反例》[研究軟體與資料，v1.0.0]。[GitHub 發行版本](https://github.com/infinitus01/three-body-field-identifiability/releases/tag/v1.0.0)。
+
+[程式採 MIT](LICENSE)，[文章、圖表、影片與資料採 CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。詳見[授權範圍](LICENSING.md)。
